@@ -24,21 +24,14 @@ I am a Business Operations and People Manager with a passion for aligning people
 
 ## 🛠️ Skills & Tools
 
-### Business Operations
-https://img.shields.io/badge/Business_Operations-Expert-blue
-https://img.shields.io/badge/Project_Management-Advanced-success
-https://img.shields.io/badge/Process_Improvement-Lean-orange
-https://img.shields.io/badge/Change_Management-Professional-yellow
+### Business Operations (TBU)
 
-### Analytics & Productivity
-https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white
-https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black
-https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white
 
-### Collaboration
-https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white
-https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white
-https://img.shields.io/badge/Microsoft_Teams-6264A7?style=for-the-badge&logo=microsoftteams&logoColor=white
+### Analytics & Productivity (TBU)
+
+
+### Collaboration (TBU)
+
 
 ---
 
